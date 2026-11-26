@@ -1,1 +1,23 @@
-test
+{
+"update_url": "https://clients2.google.com/service/update2/crx",
+
+  "manifest_version": 3,
+  "name": "Hub of Edits: Offline PDF Editor & Tools",
+  "version": "1.0.2",
+  "description": "100% offline PDF editor and toolkit. Edit, convert, and manage documents locally in your browser with zero permissions required.",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "action": {
+    "default_icon": "icon.png",
+    "default_title": "Hub of Edits"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self';"
+  }
+}

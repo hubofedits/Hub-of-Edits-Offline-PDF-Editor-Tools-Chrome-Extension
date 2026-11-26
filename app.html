@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hub of Edits: Offline PDF Editor & Tools</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Dancing+Script:wght@600&family=Great+Vibes&family=Pacifico&family=Inter:wght@400;500;600;700&display=swap">
+  
+  <!-- Embedded Offline Vendor Libraries -->
+  <script src="lib/pdf-lib.min.js"></script>
+  <script src="lib/jszip.min.js"></script>
+  <script src="lib/docx.iife.js"></script>
+</head>
+<body>
+  <!-- Header Navbar -->
+  <header class="header">
+    <div class="header-container">
+      <div class="logo" id="nav-logo">
+        <div class="logo-dot"></div>
+        hubofedits
+      </div>
+      
+      <nav class="nav-menu">
+        <button class="nav-btn" id="nav-home">Home</button>
+        
+        <!-- PDF Tools Dropdown -->
+        <div class="dropdown-container">
+          <button class="nav-btn">PDF Tools ▾</button>
+          <div class="dropdown-menu">
+            <div>
+              <span class="mega-title">CONVERT & EXTRACT</span>
+              <div class="mega-link" data-tool="jpg-to-pdf"><span class="mega-icon">◫</span> JPG to PDF</div>
+              <div class="mega-link" data-tool="pdf-to-jpg"><span class="mega-icon">◩</span> PDF to JPG</div>
+              <div class="mega-link" data-tool="pdf-to-word"><span class="mega-icon">◨</span> PDF to Word</div>
+              <div class="mega-link" data-tool="video-to-pdf"><span class="mega-icon">◧</span> Video to PDF</div>
+            </div>
+            <div>
+              <span class="mega-title">ORGANIZE & SECURITY</span>
+              <div class="mega-link" data-tool="compress-pdf"><span class="mega-icon">⊙</span> Compress PDF</div>
+              <div class="mega-link" data-tool="split-pdf"><span class="mega-icon">◮</span> Split PDF</div>
+              <div class="mega-link" data-tool="merge-pdf"><span class="mega-icon">❏</span> Merge PDF</div>
+              <div class="mega-link" data-tool="edit-pdf"><span class="mega-icon">✎</span> Edit PDF</div>
+              <div class="mega-link" data-tool="protect-pdf"><span class="mega-icon">◰</span> Protect PDF</div>
+              <div class="mega-link" data-tool="unlock-pdf"><span class="mega-icon">◳</span> Unlock PDF</div>
+              <div class="mega-link" data-tool="watermark-pdf"><span class="mega-icon">◫</span> Watermark PDF</div>
+            </div>
+          </div>
+        </div>
+
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Dynamic View Container -->
+  <main id="app-view">
+    <!-- View rendered via app.js -->
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-left">
+        <p>© 2026 hubofedits. Extension Edition.</p>
+        <p style="font-size: 0.8rem; margin-top: 0.2rem;">Privacy-focused file processing infrastructure.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Extension App Script (Module) -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
